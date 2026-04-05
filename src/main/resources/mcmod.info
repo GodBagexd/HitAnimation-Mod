@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "hitanimation",
+    "name": "HitAnimation",
+    "description": "Displays a colored overlay box on entities when you hit them, with a smooth fade-out effect.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "authorList": ["Universe"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
